@@ -1,0 +1,306 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Variables ===== */
+:root {
+  --primary-color: #FF6565;
+  --white: #fff;
+  --text-color: #ffffff;
+  --bg-gradient: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.9));
+}
+
+/* ===== Body ===== */
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text-color);
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  background: url('images/headphones_hero_1.jpg') no-repeat center center/cover;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--bg-gradient);
+}
+
+.container {
+  position: relative;
+  width: 90%;
+  max-width: 1100px;
+  z-index: 2;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 30px;
+}
+
+.logo {
+  height: 40px;
+}
+
+.nav-links a {
+  color: var(--white);
+  margin-left: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Hero Text ===== */
+.hero-text {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.hero-text h1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.hero-text h2 {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero-text button {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 15px 30px;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.hero-text button:hover {
+  opacity: 0.8;
+}
+
+.hero-text p {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ===== Responsive ===== */
+@media screen and (max-width: 480px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hero-text h1 {
+    font-size: 24px;
+  }
+
+  .hero-text h2 {
+    font-size: 16px;
+  }
+
+  .hero-text button {
+    width: 100%;
+    max-width: 250px;
+  }
+}
+
+
+/* ===== What We Do Section ===== */
+.what-we-do {
+  padding: 80px 20px;
+  background-color: #fff;
+  color: #000;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 28px;
+  margin-bottom: 50px;
+  font-weight: bold;
+}
+
+.services {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.service-item {
+  flex: 1;
+  min-width: 250px;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.service-item .icon {
+  font-size: 50px;
+  color: #FF6565;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.service-item h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.service-item p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .services {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+
+/* ===== Our Results Section ===== */
+.our-results {
+  padding: 80px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+  color: #000;
+}
+
+.our-results .section-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.section-subtitle {
+  font-size: 14px;
+  max-width: 600px;
+  margin: 0 auto 50px auto;
+  color: #555;
+}
+
+.results-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.result-item {
+  flex: 1;
+  min-width: 200px;
+  max-width: 250px;
+  margin: 0 auto;
+}
+
+.result-item .icon {
+  font-size: 50px;
+  color: #FF6565;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.result-item h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #000;
+  font-weight: bold;
+}
+
+.result-item p {
+  font-size: 14px;
+  color: #333;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .results-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ===== Contact Us Section ===== */
+.contact-us {
+  padding: 80px 20px;
+  background-color: #071629;
+  color: #fff;
+  text-align: center;
+}
+
+.contact-us .section-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.contact-us .section-subtitle {
+  font-size: 14px;
+  max-width: 600px;
+  margin: 0 auto 50px auto;
+  color: #ccc;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 15px;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+  resize: none;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #888;
+}
+
+.contact-form button {
+  background-color: #FF6565;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  padding: 15px 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #e14e4e;
+}
